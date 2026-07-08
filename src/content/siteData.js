@@ -161,7 +161,7 @@ export const projects = [
       },
     ],
     links: [
-      { label: "Live site", href: "https://main.d2jvpfm58eegef.amplifyapp.com", external: true },
+      { label: "Live site", href: "https://main.d3mhkoj92ydzo2.amplifyapp.com", external: true },
       { label: "GitHub", href: "https://github.com/nithyaumapathi/Earth-Movers", external: true },
     ],
   },
