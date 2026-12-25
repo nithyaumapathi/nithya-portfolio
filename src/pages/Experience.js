@@ -7,7 +7,7 @@ export default function ExperiencePage() {
       <header className="mb-8">
         <h1 className="text-3xl font-semibold tracking-tight text-ink md:text-4xl">Experience</h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink/75">
-          2.5+ years across enterprise banking software, full-stack development, and internal automation systems.
+          Around 3 years across enterprise software, full-stack development, and internal automation systems.
         </p>
       </header>
 

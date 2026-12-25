@@ -19,18 +19,6 @@ export default function About() {
           </Link>
         </div>
 
-        <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-card">
-          <h2 className="text-lg font-semibold text-ink">Open Source</h2>
-          <p className="mt-3 text-sm leading-relaxed text-ink/75">{site.openSource}</p>
-          <a
-            href={site.github}
-            target="_blank"
-            rel="noreferrer"
-            className="mt-4 inline-block text-sm font-semibold text-accent hover:underline"
-          >
-            View GitHub profile →
-          </a>
-        </div>
       </div>
 
       <section className="mt-10">

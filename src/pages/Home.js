@@ -10,9 +10,7 @@ export default function Home() {
       <div className="flex flex-col gap-10">
         <div>
           <p className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-sm text-accent">
-            Software Engineer & Freelancer
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Open Source Contributor
+            Java Full Stack Developer
           </p>
 
           <h1 className="mt-5 text-balance text-4xl font-semibold leading-tight tracking-tight text-ink md:text-5xl">
@@ -46,7 +44,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-card">
             <p className="text-sm font-semibold text-accent">Now</p>
             <p className="mt-2 text-sm text-ink">
@@ -54,7 +52,7 @@ export default function Home() {
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
               <Tag>Java</Tag>
-              <Tag>Spring Boot</Tag>
+              <Tag>JSP</Tag>
               <Tag>MySQL</Tag>
             </div>
           </div>
@@ -64,10 +62,6 @@ export default function Home() {
             <p className="mt-2 text-sm leading-relaxed text-ink/75">{site.freelancer}</p>
           </div>
 
-          <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-card">
-            <p className="text-sm font-semibold text-accent">Open Source</p>
-            <p className="mt-2 text-sm leading-relaxed text-ink/75">{site.openSource}</p>
-          </div>
         </div>
 
         <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-card">

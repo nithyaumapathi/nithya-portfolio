@@ -52,18 +52,17 @@ export default function SiteLayout({ children }) {
 
               <p className="mt-5 text-sm leading-relaxed text-ink/75">{site.tagline}</p>
 
-              <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div className="mt-5 grid grid-cols-1 gap-3">
                 <p className="rounded-xl bg-blue-50 px-4 py-3 text-sm leading-relaxed text-accent">
                   {site.freelancer}
-                </p>
-                <p className="rounded-xl bg-gray-50 px-4 py-3 text-sm leading-relaxed text-ink/75">
-                  {site.openSource}
                 </p>
               </div>
 
               <div className="mt-5 grid grid-cols-2 gap-3">
                 <a
-                  href={`mailto:${site.email}`}
+                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${site.email}`}
+                  target="_blank"
+                  rel="noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-4 py-3 text-sm font-medium text-white hover:bg-accent-dark"
                 >
                   <IconMail className="h-4 w-4" />

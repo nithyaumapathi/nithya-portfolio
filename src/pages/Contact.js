@@ -6,12 +6,15 @@ export default function Contact() {
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
 
-  const mailtoHref = useMemo(() => {
+  const { mailtoHref, gmailHref } = useMemo(() => {
     const subject = encodeURIComponent(`Portfolio contact — ${name || "Hello"}`);
     const body = encodeURIComponent(
       `Hi Nithya,\n\n${message || ""}\n\n—\nFrom: ${name || ""}\nEmail: ${email || ""}`
     );
-    return `mailto:${site.email}?subject=${subject}&body=${body}`;
+    return {
+      mailtoHref: `mailto:${site.email}?subject=${subject}&body=${body}`,
+      gmailHref: `https://mail.google.com/mail/?view=cm&fs=1&to=${site.email}&su=${subject}&body=${body}`,
+    };
   }, [name, email, message]);
 
   return (
@@ -30,7 +33,7 @@ export default function Contact() {
             className="mt-4 space-y-4"
             onSubmit={(e) => {
               e.preventDefault();
-              window.location.href = mailtoHref;
+              window.open(gmailHref, "_blank", "noopener,noreferrer");
             }}
           >
             <div className="grid gap-4 md:grid-cols-2">
@@ -68,18 +71,18 @@ export default function Contact() {
                 type="submit"
                 className="rounded-lg bg-accent px-5 py-3 text-sm font-semibold text-white hover:bg-accent-dark"
               >
-                Open email draft
+                Open Gmail draft
               </button>
               <a
-                href={`mailto:${site.email}`}
+                href={mailtoHref}
                 className="rounded-xl border border-black/10 bg-white/70 px-5 py-3 text-sm font-semibold text-ink hover:bg-white"
               >
-                Email directly
+                Use email app
               </a>
             </div>
           </form>
           <p className="mt-3 text-xs text-muted">
-            This form opens your email app (no data is stored on a server).
+            Opens a draft in Gmail or your email app (no data is stored on a server).
           </p>
         </div>
 
@@ -129,8 +132,7 @@ export default function Contact() {
           <div className="rounded-2xl border border-gray-200 bg-white p-6 shadow-card">
             <h2 className="text-lg font-semibold tracking-tight">What I’m looking for</h2>
             <p className="mt-3 text-sm leading-relaxed text-ink/75">
-              Software engineering roles in Banking, Healthcare, or enterprise product teams — with opportunities to
-              grow in AWS, microservices, and cloud-native architecture. {site.relocation}
+              Java backend and full-stack development roles, with opportunities to grow in AWS and cloud-based applications. {site.relocation}
             </p>
           </div>
         </div>

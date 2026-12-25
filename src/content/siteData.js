@@ -1,7 +1,7 @@
 export const site = {
   name: "Nithya Umapathi",
-  role: "Software Engineer",
-  title: "Software Engineer & Freelancer",
+  role: "Java Full Stack Developer",
+  title: "Java Full Stack Developer",
   focus: "AWS • Microservices • System Design • AI & Generative AI",
   focusNote: "Passionate about AI and generative AI — currently learning and exploring LLM-powered workflows and AI-assisted development.",
   location: "Chennai, India",
@@ -12,98 +12,142 @@ export const site = {
   github: "https://github.com/nithyaumapathi",
   resumePath: "/Nithya-Umapathi-Resume.pdf",
   summary:
-    "Software Engineer with 2.5+ years of experience developing scalable enterprise applications using Java, Spring Boot, Angular, MySQL, REST APIs, and Microservices. Experienced in Banking and Healthcare domains with a focus on product development, performance optimization, and production support. Pursuing expertise in AWS Cloud and System Design.",
+    "Java Full Stack Developer with around 3 years of experience in enterprise application development using Java, JavaScript, JSP, REST APIs, and MySQL. Experienced in feature development, backend integration, debugging, and production support. Familiar with Spring Boot, Microservices, AWS, Claude AI, and Cursor AI.",
   tagline:
-    "Software Engineer with 2.5+ years building scalable enterprise applications in Banking & Healthcare — focused on microservices, performance optimization, and AWS cloud readiness.",
+    "Java Full Stack Developer with around 3 years of experience building enterprise applications with Java, JSP, JavaScript, REST APIs and MySQL.",
   freelancer:
     "Available for freelance web development — building responsive, production-ready sites with modern stacks and AWS deployment.",
-  openSource:
-    "Actively contributing to open-source projects on GitHub through pull requests and collaborative development.",
 };
 
 export const experience = [
   {
-    company: "Intellect Design Arena",
-    title: "Full-Stack Developer",
-    location: "Chennai, India",
-    start: "May 2025",
-    end: "Present",
-    highlights: [
-      "Engineered 5+ enterprise financial modules using Java, JSP, and MySQL within a microservices architecture.",
-      "Optimized backend workflows and REST APIs, improving response time by 35%.",
-      "Refactored legacy components, reducing technical debt and improving maintainability by 30%.",
-      "Created reusable UI components, reducing frontend development effort by 25%.",
-      "Resolved critical production issues and implemented preventive fixes, reducing recurring defects by 40%.",
-      "Collaborated with cross-functional teams to deliver 15+ feature enhancements and releases.",
-    ],
+    "company": "Intellect Design Arena",
+    "title": "Associate Consultant – Full Stack Development",
+    "location": "Chennai, India",
+    "start": "May 2025",
+    "end": "Present",
+    "highlights": [
+      "Developed and enhanced enterprise application features using Java, JSP, JavaScript, and MySQL.",
+      "Optimized backend workflows and REST APIs, improving application response time by 35%.",
+      "Refactored legacy components and built reusable UI components, reducing code duplication and development effort.",
+      "Used Claude AI and Cursor AI to speed up code generation, debugging and refactoring.",
+      "Investigated and resolved production issues through root cause analysis, reducing recurring defects by 40%.",
+      "Collaborated with cross-functional teams to deliver 20+ feature enhancements."
+    ]
   },
   {
-    company: "MKS Vision Pvt Ltd",
-    title: "Software Developer",
-    location: "Coimbatore, India",
-    start: "Nov 2023",
-    end: "Apr 2025",
-    highlights: [
-      "Delivered 3+ full-stack web applications using Java, REST APIs, HTML, CSS, and JavaScript.",
-      "Integrated 10+ third-party APIs to enhance system functionality and interoperability.",
+    "company": "MKS Vision Pvt Ltd",
+    "title": "Software Developer",
+    "location": "Coimbatore, India",
+    "start": "Nov 2023",
+    "end": "Apr 2025",
+    "highlights": [
+      "Developed and delivered full-stack applications using Java, JavaScript, HTML, CSS, and REST APIs.",
       "Optimized SQL queries and database indexing, improving data retrieval performance by 40%.",
-      "Improved application performance by 50% through backend optimization and efficient data processing.",
-      "Reduced development cycle time by 25% by implementing reusable service components.",
-      "Contributed to CI/CD pipelines using Jenkins, supporting 20+ production deployments.",
+      "Enhanced backend processing and application performance by 50% through code and workflow optimization.",
+      "Implemented reusable service components, reducing development cycle time by 25%.",
+      "Contributed to Jenkins-based CI/CD pipelines, supporting 5+ production deployments."
     ],
-    recognition:
-      "Best Performer Award — Honored by the COO for exceptional performance, technical contribution, and consistent delivery excellence.",
+    "recognition": "Best Performer Award from the COO, MKS Vision"
   },
   {
-    title: "Automated File Validation & Reporting System",
-    techStack: "Python | React | MongoDB | Cron | SendGrid API",
-    start: "Nov 2023",
-    end: "Apr 2025",
-    isProject: true,
-    highlights: [
-      "Developed an automated system to validate Excel records against local files and detect mismatches.",
-      "Executed Python backend logic with a React-based interface for controlled report generation.",
-      "Integrated SendGrid API and MongoDB for automated reporting and audit logging.",
-      "Implemented exception handling and cron scheduling, ensuring 100% on-time reporting and reducing manual effort by 90%.",
-    ],
-  },
+    "title": "Automated File Validation & Reporting System (MKS Vision)",
+    "techStack": "Python | React | Node.js | MongoDB | Cron | SendGrid API",
+    "start": "Nov 2023",
+    "end": "Apr 2025",
+    "isProject": true,
+    "highlights": [
+      "Built a system with a React interface that flags mismatches between Excel records and local files.",
+      "Integrated Node.js with Python scripts (child_process), MongoDB logging and SendGrid report delivery.",
+      "Implemented cron-based scheduling and exception handling, achieving 100% on-time reporting and reducing manual effort by 90%."
+    ]
+  }
 ];
 
 export const education = [
   {
-    school: "Anna University, MIT Campus",
-    degree: "B.E. Computer Science and Engineering",
-    when: "May 2023",
-    location: "Chennai, India",
-    details: ["CGPA: 8.2/10"],
-  },
+    "school": "Madras Institute of Technology, Anna University",
+    "degree": "B.E. Computer Science and Engineering",
+    "when": "Jun 2023",
+    "location": "Chennai, India",
+    "details": [
+      "CGPA: 8.2/10"
+    ]
+  }
 ];
 
 export const skills = [
   {
-    group: "Programming Languages",
-    items: ["Java", "JavaScript", "Python", "SQL"],
+    "group": "Programming Languages",
+    "items": [
+      "Java",
+      "JavaScript",
+      "Python",
+      "SQL"
+    ]
   },
   {
-    group: "Frontend Technologies",
-    items: ["Angular", "React", "HTML5", "CSS3", "JSP"],
+    "group": "Frontend",
+    "items": [
+      "JSP",
+      "React",
+      "HTML5",
+      "CSS3"
+    ]
   },
   {
-    group: "Backend Technologies",
-    items: ["Spring Boot", "REST APIs", "Microservices", "Node.js"],
+    "group": "Backend",
+    "items": [
+      "REST APIs",
+      "Node.js"
+    ]
   },
   {
-    group: "Databases",
-    items: ["MySQL", "MongoDB", "Oracle Database"],
+    "group": "Databases",
+    "items": [
+      "MySQL",
+      "Oracle",
+      "MongoDB"
+    ]
   },
   {
-    group: "Cloud & DevOps",
-    items: ["AWS (EC2, S3, IAM, RDS, VPC)", "Docker", "Jenkins", "Git", "Maven", "CI/CD"],
+    "group": "Cloud & DevOps",
+    "items": [
+      "Jenkins",
+      "Git",
+      "Maven",
+      "CI/CD"
+    ]
   },
   {
-    group: "Testing & Automation",
-    items: ["Selenium WebDriver", "TestNG", "Cucumber (BDD)", "Postman", "REST API Testing"],
+    "group": "AI-Assisted Development",
+    "items": [
+      "Claude AI",
+      "Cursor AI"
+    ]
   },
+  {
+    "group": "Testing",
+    "items": [
+      "Selenium WebDriver",
+      "TestNG",
+      "Cucumber",
+      "Postman"
+    ]
+  },
+  {
+    "group": "Basic / Learning",
+    "items": [
+      "Spring Boot",
+      "Microservices",
+      "AWS (EC2, S3, IAM, RDS, VPC)",
+      "Docker",
+      "Angular",
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS"
+    ]
+  }
 ];
 
 export const certifications = [
@@ -118,26 +162,24 @@ export const certifications = [
 ];
 
 export const achievements = [
-  "Best Performer Award — Honored by the COO at MKS Vision Pvt Ltd for exceptional performance, technical contribution, and consistent delivery excellence.",
-  "1st Prize – Technical Symposium, Apr 2020",
+  "Best Performer Award from the COO, MKS Vision",
+  "1st Prize, Technical Symposium (April 2020)"
 ];
 
 export const coreCompetencies = [
   "Full-Stack Development",
   "Backend Engineering",
-  "Microservices Architecture",
-  "Cloud-Native Applications",
-  "AI-Assisted Development",
+  "AI-Assisted Development"
 ];
 
 export const projects = [
   {
-    title: "Earth Movers",
-    slug: "earth-movers",
+    title: "YathRock",
+    slug: "yathrock",
     category: "Freelance",
-    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "AWS Amplify"],
+    tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "AWS Amplify"],
     summary:
-      "Responsive startup company website built as a freelance project — modern landing pages, feature sections, and contact flows deployed on AWS Amplify with CI/CD.",
+      "Responsive company website built as a freelance project, showcasing AI-powered engineering solutions, features, pricing, use cases and contacts.",
     impact: [
       "Built with Next.js App Router, TypeScript, and Tailwind CSS for a fully responsive experience.",
       "Deployed to AWS Amplify with CI/CD — automatic builds on every push to main.",
@@ -169,7 +211,7 @@ export const projects = [
     title: "Automated File Validation & Reporting System",
     slug: "automated-file-report-sender",
     category: "Internal",
-    tech: ["Python", "React", "MongoDB", "Cron", "SendGrid API"],
+    tech: ["Python", "React", "Node.js", "MongoDB", "Cron", "SendGrid API"],
     summary:
       "Internal automation system developed at MKS Vision to validate Excel records against local files, detect mismatches, and send scheduled reports.",
     impact: [
@@ -179,12 +221,12 @@ export const projects = [
     note: "Built for internal company use — source code and deployment are not public.",
   },
   {
-    title: "This Portfolio (AWS-ready)",
+    title: "Personal Portfolio Website",
     slug: "portfolio-aws-ready",
     category: "Personal",
     tech: ["React", "React Router", "Tailwind CSS"],
     summary:
-      "A clean, multi-page portfolio designed for recruiters — easy to deploy to AWS (S3 + CloudFront).",
+      "A clean, multi-page portfolio designed for recruiters, deployed using AWS Amplify.",
     impact: ["Responsive layout, accessible navigation, and recruiter-friendly structure."],
   },
 ];
