@@ -222,6 +222,12 @@ export const projects = [
   },
   {
     title: "Personal Portfolio Website",
+    images: [
+      { src: "/projects/portfolio/live-site.png", caption: "Live portfolio site" },
+      { src: "/projects/portfolio/github-repo.png", caption: "GitHub repository & project structure" },
+      { src: "/projects/portfolio/github-readme.png", caption: "README with run and build steps" },
+      { src: "/projects/portfolio/aws-amplify.png", caption: "AWS Amplify deployment dashboard" },
+    ],
     slug: "portfolio-aws-ready",
     category: "Personal",
     tech: ["React", "React Router", "Tailwind CSS"],
